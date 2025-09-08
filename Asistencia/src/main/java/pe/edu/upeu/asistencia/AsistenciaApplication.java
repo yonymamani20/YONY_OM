@@ -30,7 +30,7 @@ public class AsistenciaApplication extends Application {
         SpringApplicationBuilder   builder= new SpringApplicationBuilder(AsistenciaApplication.class);
         builder.application().setWebApplicationType(WebApplicationType.NONE);
         contex=builder.run(getParameters().getRaw().toArray(new String[0]));
-        FXMLLoader loader= new FXMLLoader(getClass().getResource("/fmxl/asistencia.fmxl"));
+        FXMLLoader loader= new FXMLLoader(getClass().getResource("/fxml/maingui.fxml"));
         loader.setControllerFactory(contex::getBean);
         parent=loader.load();
     }
