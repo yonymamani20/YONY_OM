@@ -78,6 +78,9 @@ public class ParticipanteController {
         apellidoCol.setCellValueFactory(cellData-> cellData.getValue().getApellido());
         carreraCol.setCellValueFactory(celData-> new SimpleStringProperty(celData.getValue().getCarrera().toString()));
         agregarAccionesButton();
+        tipoParticipanteCol.setCellValueFactory(
+                cellData->new SimpleStringProperty(cellData.getValue().getTipoParticipante().toString())
+        );
         participantes = FXCollections.observableList(ps.findAll());
         tableRegPart.setItems(participantes);
     }
